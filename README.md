@@ -13,7 +13,7 @@
 
 ## 설치
 
-1. [전체 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.4/nuri-single-0.1.4-full.zip)(236MB)을 받아 새 폴더에 압축을 풉니다.
+1. [전체 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.5/nuri-single-0.1.5-full.zip)(236MB)을 받아 새 폴더에 압축을 풉니다.
 2. `누리레느 싱글`을 실행합니다. 처음에는 자료를 받느라 1~3분 걸립니다.
 3. 관리 창에서 파티를 등록하고, OBS에서 전체 화면 프로젝터를 엽니다.
 
@@ -25,9 +25,13 @@
 
 0.1.4 이상은 관리 창 위쪽의 `지금 업데이트`를 누르면 됩니다.
 
-0.1.0~0.1.3은 [업데이트 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.4/nuri-single-0.1.4-update.zip)을 받은 뒤, 압축을 풀지 말고 관리 창 위쪽의 `2. 받은 파일 넣기`에서 선택하세요.
+0.1.0~0.1.3은 [업데이트 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.5/nuri-single-0.1.5-update.zip)을 받은 뒤, 압축을 풀지 말고 관리 창 위쪽의 `2. 받은 파일 넣기`에서 선택하세요.
 
 버전별 변경 내용은 [릴리즈](https://github.com/Neorai0/nuri-single-download/releases)에 있습니다.
+
+## 로그 보내기
+
+처음 켤 때 `보내기`를 고른 경우에만 못 읽은 글과 화면 조각, F4로 못 읽은 파티 화면, 오류 기록, 판수를 만든 사람에게 보냅니다. 글자 인식과 오류를 고치는 데만 쓰며 설정에서 끌 수 있습니다. 화면에 게임 닉네임이 포함될 수 있습니다. 자세한 내용은 라이선스에 있습니다.
 
 ## 자료 출처
 
