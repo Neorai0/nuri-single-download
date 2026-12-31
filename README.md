@@ -13,7 +13,7 @@
 
 ## 설치
 
-1. [전체 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.2/nuri-single-0.1.2-full.zip)(236MB)을 받아 새 폴더에 압축을 풉니다.
+1. [전체 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.3/nuri-single-0.1.3-full.zip)(236MB)을 받아 새 폴더에 압축을 풉니다.
 2. `누리레느 싱글`을 실행합니다. 처음에는 자료를 받느라 1~3분 걸립니다.
 3. 관리 창에서 파티를 등록하고, OBS에서 전체 화면 프로젝터를 엽니다.
 
@@ -23,6 +23,6 @@
 
 ## 업데이트
 
-0.1.0 이상을 쓰고 있다면 [업데이트 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.2/nuri-single-0.1.2-update.zip)만 받으면 됩니다. 압축을 풀지 말고 관리 창 위쪽의 `2. 받은 파일 넣기`에서 선택하세요.
+0.1.0 이상을 쓰고 있다면 [업데이트 파일](https://github.com/Neorai0/nuri-single-download/releases/download/0.1.3/nuri-single-0.1.3-update.zip)만 받으면 됩니다. 압축을 풀지 말고 관리 창 위쪽의 `2. 받은 파일 넣기`에서 선택하세요.
 
 버전별 변경 내용은 [릴리즈](https://github.com/Neorai0/nuri-single-download/releases)에 있습니다.
