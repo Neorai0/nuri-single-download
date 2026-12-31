@@ -1,5 +1,14 @@
 # 누리레느 싱글
 
+## [▶ 0.1.1 작은 업데이트 받기 (0.02MB)](https://github.com/Neorai0/nuri-single-download/raw/main/nuri-single-0.1.1-update.zip)
+
+이미 0.1.0을 쓰고 있으면 이것만 받으세요. **압축을 풀지 말고** 관리 창 위쪽의 `2. 받은 파일 넣기`로 고르면 돼요.
+
+- 배턴터치로 넘긴 랭크업과 대타가 다음 포켓몬에게 이어지지 않던 것을 고쳤어요.
+
+---
+
+처음 받거나 0.02를 쓰고 있으면 아래 전체를 먼저 받으세요. 켜면 0.1.1 알림이 떠요.
 ## [▶ 0.1.0 전체 받기 (236MB)](https://github.com/Neorai0/nuri-single-download/raw/main/nuri-single-0.1.0-full.zip)
 
 1. 받은 zip을 새 폴더에 모두 푸세요.
